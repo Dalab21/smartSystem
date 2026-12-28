@@ -55,7 +55,7 @@ SIADM/
 └── requirements.txt         
 ## 🤝 Contribution
 
-Vos contributions sont les bienvenues ! ( possibilité de faire des **pull request**).
+Vos contributions sont les bienvenues !
 
 ## 📄 Licence
 
